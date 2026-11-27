@@ -19,7 +19,13 @@ export const MISSION_LINES=[
 'Explora el corredor del segundo nivel hasta el punto de observación. Identifica la continuidad de la circulación.',
 'Misión tres: visita el punto de convivencia del segundo nivel. Responde cómo actuar ante una obstrucción real.',
 'Ahora regresa por la escalera al control de visita del nivel uno y entrega tu compromiso de convivencia.',
-'Completaste las tres misiones. Puedes recorrer ambos niveles, consultar tus insignias y descargar tu registro.'
+"Misión cuatro: sube por la escalera occidental hasta el tercer nivel. Sigue las flechas por los tramos y descansos.",
+"Explora el corredor del tercer nivel y registra cómo conecta los accesos. Mantén libre la circulación.",
+"Llega al punto de observación del tercer nivel y documenta tu recorrido. Esta visita no certifica la obra.",
+"Misión cinco: vuelve a la escalera occidental y sube hasta la terraza. Camina por los peldaños y descansos.",
+"Recorre el paso de la terraza. Observa la cubierta sin subir a las zonas ajardinadas ni a las barandas.",
+"Visita el punto de compromiso ambiental. Cuida las zonas verdes, no dejes residuos y reporta anomalías al personal responsable.",
+"Completaste las cinco misiones. Puedes recorrer los tres niveles y la terraza, consultar tus premios y descargar tu registro educativo."
 ];
 export const TOPIC_LINES={building:'PT102 es el edificio de Administración del Patio Taller. Caminas sobre los pisos y peldaños del modelo arquitectónico. Las misiones y sus objetos temporales son una simulación educativa.',culture:'Mantén libres los accesos. Respeta los turnos, cuida el mobiliario y facilita el paso. Ante una obstrucción real, informa al personal responsable y no manipules material de obra sin autorización.',map:'El triángulo blanco eres tú. Los números indican objetivos y los cuadrados azules son guías. Sigue las flechas holográficas. El minimapa cambia con el nivel. Cada premio se obtiene una sola vez.'};
-export function guideAnswer(topic,step){return topic==='mission'?MISSION_LINES[Math.min(step,10)]:TOPIC_LINES[topic]||TOPIC_LINES.map;}
+export function guideAnswer(topic,step){return topic==='mission'?MISSION_LINES[Math.min(step,MISSION_LINES.length-1)]:TOPIC_LINES[topic]||TOPIC_LINES.map;}
