@@ -1,0 +1,13 @@
+import * as T from 'three';
+export function createNavigation(scene){
+ let data=null,nodes=[],grid=new Map(),route=[],lastKey='',lastTime=0;
+ const group=new T.Group();group.name='Hologramas de orientación';scene.add(group);
+ const shape=new T.Shape();shape.moveTo(0,.32);shape.lineTo(.23,.04);shape.lineTo(.09,.04);shape.lineTo(.09,-.27);shape.lineTo(-.09,-.27);shape.lineTo(-.09,.04);shape.lineTo(-.23,.04);shape.closePath();
+ const geometry=new T.ShapeGeometry(shape);geometry.rotateX(Math.PI/2);
+ const material=new T.MeshBasicMaterial({color:'#47e3ff',transparent:true,opacity:.85,side:T.DoubleSide,depthWrite:false});
+ const arrows=Array.from({length:24},()=>{const m=new T.Mesh(geometry,material);m.visible=false;group.add(m);return m;});
+ function point(n){return new T.Vector3(data.origin[0]+n[0]*data.spacing,n[2],data.origin[1]+n[1]*data.spacing);}
+ function nearest(p){let best=0,dist=Infinity;nodes.forEach((n,i)=>{const d=point(n).distanceToSquared(p);if(d<dist){dist=d;best=i;}});return best;}
+ function find(start,end){const queue=[start],previous=new Map([[start,-1]]);for(let k=0;k<queue.length;k++){const i=queue[k];if(i===end)break;const [x,z,y]=nodes[i];for(const [dx,dz] of [[1,0],[-1,0],[0,1],[0,-1]])for(const j of grid.get(`${x+dx},${z+dz}`)||[]){if(previous.has(j)||Math.abs(nodes[j][2]-y)>.26)continue;previous.set(j,i);queue.push(j);}}if(!previous.has(end))return [];const result=[];for(let i=end;i!==-1;i=previous.get(i))result.push(point(nodes[i]));return result.reverse();}
+ return {async load(){data=await(await fetch('navigation.json?v=3')).json();nodes=data.nodes;nodes.forEach((n,i)=>{const key=`${n[0]},${n[1]}`;if(!grid.has(key))grid.set(key,[]);grid.get(key).push(i);});},update(now,player,target,step){if(!data||!target){arrows.forEach(a=>a.visible=false);return;}if(now-lastTime>650){lastTime=now;const start=nearest(player),end=nearest(new T.Vector3(...target)),key=`${start}/${end}/${step}`;if(key!==lastKey){route=find(start,end);lastKey=key;}}let count=0,distance=0;for(let i=1;i<route.length&&count<arrows.length;i++){distance+=route[i].distanceTo(route[i-1]);if(distance<.8)continue;distance=0;const a=arrows[count++];a.visible=Math.abs(route[i].y-player.y)<1.1;a.position.copy(route[i]);a.position.y+=.15+Math.sin(now*.002-count*.6)*.015;const next=route[Math.min(route.length-1,i+1)],dir=next.clone().sub(route[i-1]);a.rotation.y=Math.atan2(dir.x,dir.z);}for(let i=count;i<arrows.length;i++)arrows[i].visible=false;material.opacity=.68+Math.sin(now*.003)*.15;},diagnostics(){return {loaded:!!data,nodes:nodes.length,visibleArrows:arrows.filter(a=>a.visible).length,route:route.map(p=>p.toArray())};}};
+}

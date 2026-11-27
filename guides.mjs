@@ -1,15 +1,25 @@
 import * as T from 'three';
+import {createGuideModel} from './guide-model.mjs?v=3';
 export function createGuides(scene,y){
  const loader=new T.TextureLoader();
  const guides=[{id:'welcome',name:'Guía de visita',image:'assets/guide-welcome.png',position:new T.Vector3(-8.5,y,-4.4),intro:'¡Hola! Soy tu guía de visita. Estás en Administración PT102. Te ayudaré a completar la inspección educativa.'},{id:'culture',name:'Guía de cultura ciudadana',image:'assets/guide-culture.jpg',position:new T.Vector3(3.6,y,-.15),intro:'¡Bienvenido! Cuidar el Metro empieza por cuidar el espacio que compartimos. Conversemos sobre circulación y convivencia.'}];
- for(const g of guides){const tex=loader.load(g.image);tex.colorSpace=T.SRGBColorSpace;const sprite=new T.Sprite(new T.SpriteMaterial({map:tex,transparent:true,alphaTest:.08}));sprite.center.set(.5,0);sprite.position.copy(g.position);sprite.scale.set(g.id==='welcome'?1.5:1.45,1.9,1);scene.add(sprite);g.sprite=sprite;
+ for(const g of guides){g.model=createGuideModel(g.id==='culture');g.model.root.position.copy(g.position);scene.add(g.model.root);
  const base=new T.Mesh(new T.CylinderGeometry(.45,.5,.08,32),new T.MeshStandardMaterial({color:'#254658',metalness:.5,roughness:.5}));base.position.copy(g.position).add(new T.Vector3(0,.035,0));scene.add(base);
  const c=document.createElement('canvas');c.width=512;c.height=96;const ctx=c.getContext('2d');ctx.fillStyle='#122b3a';ctx.fillRect(0,0,512,96);ctx.fillStyle='#8de4ff';ctx.font='bold 29px Arial';ctx.textAlign='center';ctx.fillText(g.id==='welcome'?'GUÍA · INFORMACIÓN':'GUÍA · CULTURA',256,59);const label=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(c)}));label.position.copy(g.position).add(new T.Vector3(0,2.12,0));label.scale.set(1.65,.31,1);scene.add(label);}
  return guides;
 }
-export function guideAnswer(topic,step){
- if(topic==='mission')return ['Abre la puerta acristalada, justo al frente. Después recoge el encargo en la tableta dentro del vestíbulo.','La tableta está dentro, a la izquierda del recorrido. Acércate y usa el botón de interacción.','Rodea el patio de vidrio por el corredor superior del minimapa. La caja está en el punto 3/4. No atravieses el cerramiento.','Ya registraste el hallazgo. En esta simulación puedes retirar la caja con el botón de interacción.','Regresa al control de visita, punto 5 del minimapa, para entregar el informe.','Terminaste la inspección. Puedes consultar tus premios y descargar el registro.'][Math.min(step,5)];
- if(topic==='building')return 'PT102 es el edificio de Administración del Patio Taller. Su geometría proviene del modelo arquitectónico del proyecto. La misión usa la planta baja; sus objetos temporales y situaciones son ficticios.';
- if(topic==='culture')return 'Mantén libres los pasos y accesos. Respeta los turnos, cuida el mobiliario y facilita el paso a quien lo necesita. Ante una obstrucción real, informa al personal responsable; no manipules materiales de obra sin autorización.';
- return 'El triángulo blanco del minimapa eres tú; los números son los objetivos. Amarillo: objetivo actual. Verde: completado. Los cuadrados azules son los guías. Cada acción válida suma puntos una sola vez. Completar la misión desbloquea la insignia Inspector PT102.';
-}
+export const MISSION_LINES=[
+'Abre la puerta acristalada y sigue las flechas azules hasta la tableta del vestíbulo.',
+'Acércate a la tableta y recoge el encargo. El holograma te muestra el camino.',
+'Sigue las flechas por el corredor que rodea el patio de vidrio. Registra la caja que obstruye el paso.',
+'Ya documentaste el hallazgo. Retira la caja de esta simulación y mantén libre el paso.',
+'Regresa al control de visita para entregar el informe. Luego podrás iniciar la exploración del segundo nivel.',
+'Misión dos: sigue las flechas hasta el inicio de la escalera occidental. Registra el punto de partida antes de subir.',
+'Sube caminando por los dos tramos y el descanso de la escalera. Confirma tu llegada al segundo nivel.',
+'Explora el corredor del segundo nivel hasta el punto de observación. Identifica la continuidad de la circulación.',
+'Misión tres: visita el punto de convivencia del segundo nivel. Responde cómo actuar ante una obstrucción real.',
+'Ahora regresa por la escalera al control de visita del nivel uno y entrega tu compromiso de convivencia.',
+'Completaste las tres misiones. Puedes recorrer ambos niveles, consultar tus insignias y descargar tu registro.'
+];
+export const TOPIC_LINES={building:'PT102 es el edificio de Administración del Patio Taller. Caminas sobre los pisos y peldaños del modelo arquitectónico. Las misiones y sus objetos temporales son una simulación educativa.',culture:'Mantén libres los accesos. Respeta los turnos, cuida el mobiliario y facilita el paso. Ante una obstrucción real, informa al personal responsable y no manipules material de obra sin autorización.',map:'El triángulo blanco eres tú. Los números indican objetivos y los cuadrados azules son guías. Sigue las flechas holográficas. El minimapa cambia con el nivel. Cada premio se obtiene una sola vez.'};
+export function guideAnswer(topic,step){return topic==='mission'?MISSION_LINES[Math.min(step,10)]:TOPIC_LINES[topic]||TOPIC_LINES.map;}
