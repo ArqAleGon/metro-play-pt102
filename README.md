@@ -2,6 +2,10 @@
 
 Juego independiente: https://arqalegon.github.io/metro-play-pt102/
 
+## Mapa pixel art y acceso a modelos
+
+La portada es un mapa cenital ilustrado con 11 edificios, trenes animados y maquinaria. Es esquemático y no tiene escala topográfica. Diez edificios abren sus GLB locales en un visor con giro, zoom y vista superior; PT110 no tiene geometría disponible. PT102 conserva el recorrido jugable en `pt102.html`, sus cinco misiones y sus claves de guardado. El botón Mapa permite regresar. La animación puede pausarse y respeta la preferencia de movimiento reducido. La lista de edificios permite selección por teclado.
+
 ## Cinco misiones · tres niveles y terraza
 
 1. Un acceso seguro: abrir acceso, recoger encargo, documentar y despejar una obstrucción simulada, entregar registro.
