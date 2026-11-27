@@ -39,3 +39,7 @@ Las referencias visuales pertenecen a sus titulares; su inclusión no concede de
 
 
 La versión 5 conserva los 10 objetivos completados de la versión anterior y añade 6 objetivos, 1.000 XP y dos insignias. Total: 2.500 XP y siete insignias, incluidas las visitas a los guías.
+
+## Correcciones v8
+
+El enlace Mapa del encabezado de PT102 recibe clic y toque. Tres trenes se animan en una capa de la portada jugable, independientemente del video de presentación. La animación se pausa con los diálogos, la pestaña oculta, la preferencia de movimiento reducido y la presencia del jugador en el cruce ilustrado. Las misiones y las claves de progreso no cambian.
