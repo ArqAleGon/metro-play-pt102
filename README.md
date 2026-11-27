@@ -4,7 +4,9 @@ Juego independiente: https://arqalegon.github.io/metro-play-pt102/
 
 ## Mapa pixel art y acceso a modelos
 
-La portada es un mapa cenital ilustrado con 11 edificios, trenes animados y maquinaria. Es esquemático y no tiene escala topográfica. Diez edificios abren sus GLB locales en un visor con giro, zoom y vista superior; PT110 no tiene geometría disponible. PT102 conserva el recorrido jugable en `pt102.html`, sus cinco misiones y sus claves de guardado. El botón Mapa permite regresar. La animación puede pausarse y respeta la preferencia de movimiento reducido. La lista de edificios permite selección por teclado.
+La portada es un entorno RPG en pixel art: robot con movimiento por teclado, clic y controles táctiles, cámara de seguimiento, colisiones y rutas hasta once destinos. Diez edificios disponen de modelos 3D locales; PT102 conserva cinco misiones y el progreso previo. PT110 permanece pendiente. El plano de la versión 6 se conserva en atlas.html.
+
+El arte de la versión 7 se generó con Higgsfield usando vistas de los diez modelos BIM como referencia: estudio arquitectónico y mapa de juego. Se conservan formas y rasgos principales, pero la distribución y la ambientación son ilustrativas, sin escala topográfica ni verificación fotográfica de acabados. arte.html permite comparar las referencias y la interpretación.
 
 ## Cinco misiones · tres niveles y terraza
 

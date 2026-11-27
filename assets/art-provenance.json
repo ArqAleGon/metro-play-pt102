@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "provider": "Higgsfield",
+  "source": "Ten existing local BIM building models; rendered reference contact sheet",
+  "referenceMediaId": "307eccd9-eb21-450a-b504-0ef8aa1a7d4c",
+  "studyJobId": "6d296951-c484-4be8-babd-917cb2febb77",
+  "mapJobId": "38852b0f-c39f-495e-9347-1f7eb04e8059",
+  "videoJobId": "5ca61eb5-29aa-4d6e-a3f4-052e900be50a",
+  "imageModel": "gpt_image_2_6",
+  "videoModel": "seedance_2_5",
+  "limitations": [
+    "Illustrated game arrangement, not native site coordinates",
+    "Small details and finishes are AI interpretations, not photographic verification",
+    "PT103 reference contains dispersed small components; its booth is simplified",
+    "PT110 has no model and remains a fenced pending area",
+    "Video is illustrative, not a gameplay recording"
+  ]
+}
