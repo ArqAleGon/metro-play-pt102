@@ -66,3 +66,7 @@ Se completan 61 empalmes y aproximaciones a fachadas mediante curvas tangentes, 
 
 ## V13 — Distribución de flota
 10 trenes circulando y 13 estacionados sobre las vías. Se conservan los 23 trenes y su diseño.
+
+
+## V14 — Acabado del atlas original
+Texturas de asfalto y andenes, bancas, luminarias, árboles y jardineras reutilizados del atlas ilustrado original. Mayor detalle de balasto, durmientes y rieles; sombras bajo edificios. Geometría BIM, líneas y recorridos idénticos a V13. Se conservan diez trenes circulando y trece estacionados. Mobiliario y paisajismo simulados.

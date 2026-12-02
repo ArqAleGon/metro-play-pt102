@@ -60,5 +60,14 @@
     "moving": 10,
     "parked": 13,
     "simulated": true
+  },
+  "v14": {
+    "styleSource": "patio-rpg-v7.png: original illustrated asphalt, paving, trees, flower beds, benches and lamps reused in canvas",
+    "layout": "site-layout.json, rail-layout.json and train-routes.json byte-identical to v13",
+    "scenery": "Simulated, decorative; does not alter BIM collision mask",
+    "fleet": {
+      "moving": 10,
+      "parked": 13
+    }
   }
 }
