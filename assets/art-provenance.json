@@ -69,5 +69,15 @@
       "moving": 10,
       "parked": 13
     }
+  },
+  "v15": {
+    "asset": "railway-gems-v15.png",
+    "provider": "Higgsfield",
+    "model": "gpt_image_2_6",
+    "job": "3d1f88eb-f1d0-4375-96e9-dbb655ae82a6",
+    "purpose": "Ten railway collectible illustrations for mission 01",
+    "status": "completed",
+    "layout": "No changes to building placement, rail alignment or fleet routes",
+    "fiction": "Illustrations and learning descriptions; contract icon is not a real contract"
   }
 }

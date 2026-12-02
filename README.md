@@ -70,3 +70,9 @@ Se completan 61 empalmes y aproximaciones a fachadas mediante curvas tangentes, 
 
 ## V14 — Acabado del atlas original
 Texturas de asfalto y andenes, bancas, luminarias, árboles y jardineras reutilizados del atlas ilustrado original. Mayor detalle de balasto, durmientes y rieles; sombras bajo edificios. Geometría BIM, líneas y recorridos idénticos a V13. Se conservan diez trenes circulando y trece estacionados. Mobiliario y paisajismo simulados.
+
+
+## V15 — Misión 01: Gemas ferroviarias
+Diez objetos únicos generados en Higgsfield (job 3d1f88eb-f1d0-4375-96e9-dbb655ae82a6). Una ubicación aleatoria en cada uno de diez sectores, sobre la red accesible y fuera de edificios, rieles y árboles. E o botón táctil para recoger; 100 XP por gema y 250 XP de cierre. Colección, semilla y progreso persistidos bajo metro-patio-gems-v1; misma distribución al recargar. Bitácora, pistas por zona y nueva búsqueda con confirmación.
+Administración PT102 solo se habilita al reunir diez gemas distintas; su enlace directo también verifica el requisito. Los XP del mapa se muestran en Administración. Se conservan las misiones administrativas existentes.
+Alcance de esta entrega: únicamente la misión 01 y su enlace con Administración. El ensamblaje de seis coches en Cocheras, los ensayos de Vía de pruebas y la combinación de Lavado descritos en el encargo quedan para las siguientes entregas; no se presentan como implementados.

@@ -2,7 +2,7 @@ import {levelOf} from './levels.mjs?v=5';
 import {createAdaptiveCamera} from './camera.mjs?v=4';
 import {createNavigation} from './navigation.mjs?v=5';
 import {createMetroRobot} from './robot.mjs?v=5';
-import {createExperience} from './experience.mjs?v=5';
+import {createExperience} from './experience.mjs?v=15';
 import * as T from 'three';
 import {GLTFLoader} from './vendor/GLTFLoader.js';
 import {MeshoptDecoder} from './vendor/meshopt_decoder.module.js';
