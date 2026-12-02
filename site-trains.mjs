@@ -2,10 +2,10 @@
 export function createTrains(data){
  let elapsed=0,sprite=null;
  const length=p=>p.slice(1).reduce((sum,b,i)=>sum+Math.hypot(b[0]-p[i][0],b[1]-p[i][1]),0);
- const routes=data.trainRoutes.map((r,i)=>({...r,length:length(r.path),speed:12+(i%5)*1.3,phase:Math.max(0,r.homeDistance-79.4)/(12+(i%5)*1.3)}));
+ const routes=data.trainRoutes.map((r,i)=>({...r,moving:i<10,length:length(r.path),speed:12+(i%5)*1.3,phase:Math.max(0,r.homeDistance-79.4)/(12+(i%5)*1.3)}));
  const cuts=[0,81,180,268,357],scale=.4,half=357*scale/2;
  function sample(r,d){let remaining=Math.max(0,Math.min(r.length,d));for(let i=1;i<r.path.length;i++){const a=r.path[i-1],b=r.path[i],n=Math.hypot(b[0]-a[0],b[1]-a[1]);if(remaining<=n||i===r.path.length-1){const t=n?remaining/n:0;return {x:a[0]+(b[0]-a[0])*t,y:a[1]+(b[1]-a[1])*t,angle:Math.atan2(b[1]-a[1],b[0]-a[0])};}remaining-=n;}}
- function position(r){const span=Math.max(1,r.length-2*(half+8)),v=((elapsed+r.phase)*r.speed)%(span*2),forward=v<span;return {d:half+8+(forward?v:span*2-v),forward};}
+ function position(r){const span=Math.max(1,r.length-2*(half+8)),v=(((r.moving?elapsed:0)+r.phase)*r.speed)%(span*2),forward=v<span;return {d:half+8+(forward?v:span*2-v),forward};}
  function cars(r){const pos=position(r),flipped=Math.cos(sample(r,pos.d).angle)<0;return cuts.slice(1).map((end,i)=>{
   const start=cuts[i],a=sample(r,pos.d-half+start*scale+.5),b=sample(r,pos.d-half+end*scale-.5);
   const raw=Math.atan2(b.y-a.y,b.x-a.x);
@@ -25,5 +25,5 @@ export function createTrains(data){
     ctx.drawImage(sprite,p.start,0,p.end-p.start,30,-p.width/2,-8,p.width,12);ctx.restore();}
   }
  }
- return {draw,diagnostics:()=>({elapsed,source:data.source,style:"original-v7-pixel-sprite",count:routes.length,articulatedCars:4,positions:routes.map(r=>({id:r.id,...sample(r,position(r).d),distance:position(r).d,length:r.length,cars:cars(r)}))})};
+ return {draw,diagnostics:()=>({elapsed,source:data.source,style:"original-v7-pixel-sprite",count:routes.length,movingCount:routes.filter(r=>r.moving).length,parkedCount:routes.filter(r=>!r.moving).length,articulatedCars:4,positions:routes.map(r=>({id:r.id,moving:r.moving,...sample(r,position(r).d),distance:position(r).d,length:r.length,cars:cars(r)}))})};
 }

@@ -62,3 +62,7 @@ Se completan 61 empalmes y aproximaciones a fachadas mediante curvas tangentes, 
 
 ## V12 — Flota y articulaciones
 23 trenes animados según la cantidad indicada por el usuario. Recorridos continuos sobre líneas y empalmes existentes, con inversión en extremos. Sprite original dividido en cuatro coches por sus uniones, orientación común para evitar inversiones y fuelles entre extremos. Flota y movimientos simulados; no inventario operativo.
+
+
+## V13 — Distribución de flota
+10 trenes circulando y 13 estacionados sobre las vías. Se conservan los 23 trenes y su diseño.

@@ -54,5 +54,11 @@
     "countSource": "User supplied count; simulated fleet, not an operational inventory",
     "trainArtwork": "Original v7 sprite split at four real car joints; upright consist orientation",
     "routes": "train-routes.json: continuous connected paths on surveyed tracks and v11 inferred junctions"
+  },
+  "v13": {
+    "fleetCount": 23,
+    "moving": 10,
+    "parked": 13,
+    "simulated": true
   }
 }

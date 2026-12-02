@@ -1,10 +1,10 @@
-import {createRails} from './site-rails.mjs?v=12';
+import {createRails} from './site-rails.mjs?v=13';
 // All buildings share this single native BIM projection. No per-building translation.
 export async function createSite(){
- const layout=await(await fetch('site-layout.json?v=12')).json(),W=layout.width,H=layout.height;
+ const layout=await(await fetch('site-layout.json?v=13')).json(),W=layout.width,H=layout.height;
  const load=src=>new Promise((resolve,reject)=>{const i=new Image();i.onload=()=>resolve(i);i.onerror=reject;i.src=src;});
- const railData=await(await fetch('rail-layout.json?v=12')).json(),rails=createRails(railData);
- railData.trainRoutes=(await(await fetch('train-routes.json?v=12')).json()).routes;
+ const railData=await(await fetch('rail-layout.json?v=13')).json(),rails=createRails(railData);
+ railData.trainRoutes=(await(await fetch('train-routes.json?v=13')).json()).routes;
  const [ix,iy]=layout.imageOffset;
  const native=await load('assets/site-native-v9.png');
  const layer=document.createElement('canvas');layer.width=W;layer.height=H;const c=layer.getContext('2d',{willReadFrequently:true});c.drawImage(native,ix,iy);
