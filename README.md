@@ -58,3 +58,7 @@ Los tres trenes animados siguen VP, E8 y MP3. Su escala, velocidad y operación 
 
 ## V11 — Empalmes y estética del material rodante
 Se completan 61 empalmes y aproximaciones a fachadas mediante curvas tangentes, con autorización del usuario. `junctions` distingue cada tramo inferido y conserva intactos los 1.341 puntos originales. Se mantienen topes en los finales de vía. La descripción de falta de empalmes de V10 queda superada por esta versión. Se reutiliza el sprite pixel art detallado de V7/V8, con vagones articulados que giran sobre las curvas.
+
+
+## V12 — Flota y articulaciones
+23 trenes animados según la cantidad indicada por el usuario. Recorridos continuos sobre líneas y empalmes existentes, con inversión en extremos. Sprite original dividido en cuatro coches por sus uniones, orientación común para evitar inversiones y fuelles entre extremos. Flota y movimientos simulados; no inventario operativo.

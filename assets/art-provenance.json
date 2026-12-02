@@ -48,5 +48,11 @@
     "inferredJunctions": 61,
     "surveyPointsUnchanged": true,
     "junctionStatus": "Educational inference by continuity and tangency; not surveyed geometry"
+  },
+  "v12": {
+    "fleetCount": 23,
+    "countSource": "User supplied count; simulated fleet, not an operational inventory",
+    "trainArtwork": "Original v7 sprite split at four real car joints; upright consist orientation",
+    "routes": "train-routes.json: continuous connected paths on surveyed tracks and v11 inferred junctions"
   }
 }
