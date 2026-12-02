@@ -11,9 +11,13 @@ export const GEMS=[
  {id:'viaducto',name:'Segmento de viaducto',kind:'Infraestructura',text:'El viaducto soporta la vía elevada y transmite las cargas a sus apoyos.'},
  {id:'plinto',name:'Plinto ferroviario',kind:'Infraestructura',text:'El plinto sirve de apoyo a los elementos de fijación de la vía.'}
 ];
+export const THEMES={train:{name:'Piezas de tren',color:'#ef767c'},bim:{name:'Modelos BIM',color:'#62cfff'},contract:{name:'Contratos',color:'#ffcf60'},viaduct:{name:'Viaducto',color:'#b89aff'}};
+const themes=['train','train','train','viaduct','train','bim','bim','contract','viaduct','viaduct'];
+const simple=['La parte delantera del tren reúne equipos para conducirlo.','Las ruedas llevan el peso del tren y ruedan sobre los rieles.','La unión entre coches permite recorrer curvas y pasar de un coche a otro.','Los rieles guían el tren; sus apoyos sostienen el peso.','El cuerpo del coche protege el espacio donde viajan las personas.','Un modelo BIM es una maqueta digital con información de lo que representa.','Los planos muestran medidas y detalles para construir y revisar.','Un contrato deja por escrito qué debe hacer cada participante.','El viaducto es la estructura que sostiene las vías elevadas.','El plinto ayuda a sostener y fijar la vía.'];
+GEMS.forEach((g,i)=>Object.assign(g,{theme:themes[i],simple:simple[i]}));
 const valid=new Set(GEMS.map(g=>g.id));
-export function parseState(raw){try{const s=JSON.parse(raw);if(s?.version!==1||!Number.isInteger(s.seed)||s.seed<1||s.seed>4294967295||!Array.isArray(s.collected))return null;return {version:1,seed:s.seed,collected:[...new Set(s.collected.filter(id=>valid.has(id)))],started:s.started===true};}catch{return null;}}
-export function freshState(seed){return {version:1,seed:(seed>>>0)||1,collected:[],started:false};}
+export function parseState(raw){try{const s=JSON.parse(raw);if(s?.version!==1||!Number.isInteger(s.seed)||s.seed<1||s.seed>4294967295||!Array.isArray(s.collected))return null;return {version:1,seed:s.seed,collected:[...new Set(s.collected.filter(id=>valid.has(id)))],started:s.started===true,mode:s.mode==='expert'?'expert':'explorer'};}catch{return null;}}
+export function freshState(seed){return {version:1,seed:(seed>>>0)||1,collected:[],started:false,mode:'explorer'};}
 export function summary(s){const count=new Set(s.collected.filter(id=>valid.has(id))).size;return {count,total:10,xp:count*100+(count===10?250:0),unlocked:count===10};}
 export function collect(s,id){if(!valid.has(id)||s.collected.includes(id))return false;s.collected.push(id);return true;}
 export function readStored(){let state=null;try{state=parseState(sessionStorage.getItem(MISSION_KEY));}catch{}if(!state)try{state=parseState(localStorage.getItem(MISSION_KEY));}catch{}return state;}

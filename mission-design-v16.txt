@@ -1,0 +1,104 @@
+Metro Digital: Patio Taller – Las 5 misiones reescritas
+Documento de trabajo para público de 8 a 17 años. Se mantiene el orden original y la lógica de desbloqueo (cada misión libera la siguiente). Cada misión responde a la pregunta: ¿qué aprende el jugador? Los datos que deben confirmarse con el equipo técnico del Metro están marcados con [validar].
+Antes de la misión 1: la entrada
+• Elegir nivel: «¿Eres Explorador o Experto?», con dibujo y una frase corta.
+• Personaje guía: un trabajador o trabajadora del Metro que da la bienvenida y presenta cada misión en una o dos frases. Es quien «habla» en todas las misiones.
+• Panel de progreso: 5 casillas, una por misión, que se iluminan al completarlas.
+Misión 1: Tesoros del Metro (mapa general)
+Aspecto
+Descripción
+Qué aprende
+Que detrás del Metro hay trenes, planos digitales, contratos y obra civil
+Qué hace
+Recorre el patio y recoge 10 gemas. Hay 4 colores, uno por tema: piezas de tren, modelos BIM, contratos y viaducto
+Cómo gana
+Con 10 gemas, cada una con un dato curioso corto que queda guardado en su «álbum». Se abre la Administración
+Duración
+5 a 8 minutos
+Explorador
+Las gemas brillan y hay una flecha que marca la más cercana
+Experto
+Sin brillo. Solo un indicador «frío / caliente» y datos más técnicos
+Consejo: reparte las gemas por zonas del mapa, aunque la posición exacta sea aleatoria. Si una cae lejísimos, el jugador se frustra.
+Misión 2: ¿Quién hace funcionar el Metro? (Administración)
+Era la misión que estaba vacía.
+Aspecto
+Descripción
+Qué aprende
+Los oficios que mantienen el Metro funcionando
+Qué hace
+Dentro del edificio aparecen 5 puestos: operación de trenes, mantenimiento, ingeniería y control, atención al ciudadano y seguridad. Van llegando «casos del día» (por ejemplo, «una puerta del tren no cierra») y el jugador arrastra cada caso al puesto que lo resuelve
+Cómo gana
+Resuelve bien 5 de 6 casos. Cada error explica el porqué, sin castigar
+Duración
+4 a 6 minutos
+Explorador
+4 casos, cada puesto con un ícono grande y un solo oficio correcto
+Experto
+8 casos, algunos donde intervienen dos oficios a la vez
+Consejo: los casos pueden salir de situaciones reales del Metro. Eso la hace la misión más conectada con el ciudadano. [validar casos reales]
+Misión 3: Arma tu tren (Cocheras)
+Es la mejor misión de la propuesta; solo se hace menos larga.
+Aspecto
+Descripción
+Qué aprende
+De qué partes está hecho un tren y cómo se identifica cada uno
+Qué hace
+Arma un vagón completo con sus piezas (cabezote, cuerpo, articulación, rieles, plintos, ruedas). Luego completa los otros 5 con un ensamblaje rápido por tipo de vagón (cabeza o intermedio). Al final, el tren de 6 vagones arranca
+Cómo gana
+Tren completo en marcha, más una pregunta final: «¿qué significa el número de este tren?» [validar]
+Duración
+8 a 10 minutos
+Explorador
+Hay una silueta guía y las piezas solo encajan en el orden correcto
+Experto
+Sin silueta. Las piezas se ordenan por función y hay un cronómetro opcional
+Por qué cambió: armar 6 vagones pieza por pieza son 36 o más acciones repetidas. Armar uno bien y acelerar el resto mantiene el reto sin cansar.
+Misión 4: Del conductor al piloto automático (Vía de pruebas)
+Es la que más cambió, porque pulsar la barra espaciadora cansa y no enseña.
+Aspecto
+Descripción
+Qué aprende
+La diferencia entre un tren con operador y uno automático (GOA4)
+Qué hace
+Fase 1, con operador: el jugador mantiene presionado un botón para acelerar y lo suelta para frenar, intentando parar el tren en una marca. 3 intentos. Fase 2, GOA4: activa el modo automático y ve cómo el tren frena exacto, sin errores. Al final aparece una comparación lado a lado
+Cómo gana
+Completa las dos fases. Los 500 km (operador) y 1000 km (GOA4) se mantienen como una barra de recorrido que se llena con cada parada lograda, no con pulsaciones repetidas
+Duración
+6 a 8 minutos
+Explorador
+La marca de frenado es grande y el tren avisa con una luz cuándo soltar
+Experto
+Margen de parada estrecho; la comparación final muestra precisión y seguridad [validar]
+Explicación para el jugador: «GOA4 es un tren que se conduce solo, como un piloto automático».
+Importante: si será en celular, el botón de acelerar se toca en pantalla en vez de usar la barra espaciadora.
+Misión 5: El código del lavadero (Lavado)
+Aspecto
+Descripción
+Qué aprende
+Que lavar un tren es un proceso con pasos, no solo «echar agua»
+Qué hace
+Ve el vagón y la máquina con 3 interruptores etiquetados con su función (por ejemplo, agua, detergente, cepillos). Por el patio y el edificio hay pistas sueltas, como un cartel del manual, que dan el orden correcto de los pasos [validar con el proceso real]
+Cómo gana
+Activa los interruptores en el orden correcto. La máquina lava el vagón y el jugador recibe la explicación en texto y audio
+Duración
+5 minutos
+Explorador
+El manual está visible con dibujos y cada paso correcto enciende una luz verde
+Experto
+El manual es solo texto y parcial. Una sola luz general. Tras 3 fallos se ofrece una pista
+Por qué cambió: con 3 interruptores y una sola combinación, el jugador adivina sin aprender. Con pistas deduce, y eso se siente como un logro.
+Cierre: el final de la experiencia
+Al terminar la misión 5, en vez de «regresa al mapa»:
+• El guía felicita al jugador y le entrega la insignia «Aprendiz de Patio Taller», que se puede descargar o compartir.
+• Se muestra el álbum de datos curiosos que recolectó.
+• Se invita a repetir en el otro nivel: «¿Te animas a probar como Experto?»
+Duración total: unos 30 a 40 minutos. Si resulta largo para el público de 8 años, se puede permitir pausar y retomar en otra sesión.
+Qué hay que validar con el equipo del Metro
+1.  Qué significa la numeración de cada tren.
+2.  Los casos reales para la misión de Administración.
+3.  El orden real del proceso de lavado.
+4.  Los datos curiosos de las 10 gemas, con fuente confiable.
+5.  Los datos de GOA4 y operador que se pueden compartir públicamente.
+
+ESTADO DE IMPLEMENTACIÓN: Misión 1 adaptada. Misiones 2–5: diseño pendiente de implementación y validaciones indicadas. Administración mantiene temporalmente sus actividades existentes. No se presentan simulaciones como desempeño real del Metro.

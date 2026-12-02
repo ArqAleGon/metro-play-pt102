@@ -1,4 +1,4 @@
-import {mapXP} from './gem-mission-core.mjs?v=15';
+import {mapXP} from './gem-mission-core.mjs?v=16';
 import {GuideVoice} from './voice.mjs?v=5';
 import {GameAudio} from './audio.mjs?v=5';
 import {award,restoreRewards,rewardSummary,REWARDS} from './rewards.mjs?v=5';
