@@ -43,3 +43,8 @@ La versión 5 conserva los 10 objetivos completados de la versión anterior y a�
 ## Correcciones v8
 
 El enlace Mapa del encabezado de PT102 recibe clic y toque. Tres trenes se animan en una capa de la portada jugable, independientemente del video de presentación. La animación se pausa con los diálogos, la pestaña oculta, la preferencia de movimiento reducido y la presencia del jugador en el cruce ilustrado. Las misiones y las claves de progreso no cambian.
+
+
+## V9 — Implantación BIM y exteriores simulados
+Diez modelos comparten origen [86550,2541.5,-105450], rotación -atan2(.504612267,.8633461) y escala 2.7 px/m. `site-layout.json` conserva límites y anclas nativas; no hay desplazamientos individuales. PT110 queda pendiente. Los accesos son puntos de interacción del juego, no puertas certificadas.
+La máscara de `site-native-v9.png` limita la pintura Higgsfield (`629b023a-93df-4142-9fe4-5d2833c95a6c`) a las siluetas del modelo. Vías, trenes, andenes peatonales y paisajismo son simulados; no representan diseños ferroviarios ni estado construido.

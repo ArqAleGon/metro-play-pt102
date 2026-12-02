@@ -1,0 +1,334 @@
+{
+  "width": 2400,
+  "height": 1152,
+  "scale": 2.7,
+  "offset": [
+    210,
+    270
+  ],
+  "heightShear": 0.45,
+  "origin": [
+    86550,
+    2541.5,
+    -105450
+  ],
+  "rotationY": -0.5289327930994795,
+  "source": "GLB locales del catálogo BIM; una transformación compartida, sin desplazamientos por edificio.",
+  "buildings": [
+    {
+      "id": "PT102",
+      "bounds": {
+        "min": [
+          -37.52366638183594,
+          2.9399399757385254,
+          -17.212486267089844
+        ],
+        "max": [
+          32.71128463745117,
+          20.511262893676758,
+          10.191513061523438
+        ]
+      },
+      "anchorNative": [
+        4.541067860933422,
+        -15.720822530439252
+      ],
+      "anchor": [
+        579.2608832245203,
+        686.553779167814
+      ],
+      "sourceFiles": [
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r01.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r02.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r03.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r04.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r05.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r06.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r07.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r08.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r09.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r10.glb",
+        "assets/models/registration/pt102-l1t1-1542-102-con-ed-arq-mo-0001-r11.glb"
+      ]
+    },
+    {
+      "id": "PT103",
+      "bounds": {
+        "min": [
+          -173.45936584472656,
+          2.650099992752075,
+          -11.982987403869629
+        ],
+        "max": [
+          612.9774169921875,
+          9.70009994506836,
+          82.23893737792969
+        ]
+      },
+      "anchorNative": [
+        -167.52174354553222,
+        5.705949896723032
+      ],
+      "anchor": [
+        114.69129242706302,
+        744.4060647211522
+      ],
+      "sourceFiles": [
+        "assets/models/pt-103-caseta-control-hq-p01-v00.glb",
+        "assets/models/pt-103-caseta-control-hq-p01-v00-p02.glb",
+        "assets/models/pt-103-caseta-control-hq-p02-v00.glb"
+      ]
+    },
+    {
+      "id": "PT104",
+      "bounds": {
+        "min": [
+          -180.76649475097656,
+          1.5750999450683594,
+          -219.3711700439453
+        ],
+        "max": [
+          265.95562744140625,
+          15.014314651489258,
+          -161.79725646972656
+        ]
+      },
+      "anchorNative": [
+        44.659418113196075,
+        -165.49917374795942
+      ],
+      "anchor": [
+        687.5804289056294,
+        282.1522308805096
+      ],
+      "sourceFiles": [
+        "assets/models/registration/pt104-l1t1-1542-104-con-ed-arq-mo-0001-r01.glb",
+        "assets/models/registration/pt104-l1t1-1542-104-con-ed-arq-mo-0001-r02.glb",
+        "assets/models/registration/pt104-l1t1-1542-104-con-ed-arq-mo-0001-r03.glb",
+        "assets/models/registration/pt104-l1t1-1542-104-con-ed-arq-mo-0001-r04.glb"
+      ]
+    },
+    {
+      "id": "PT105",
+      "bounds": {
+        "min": [
+          -148.1759796142578,
+          3.2999000549316406,
+          -139.58900451660156
+        ],
+        "max": [
+          36.030216217041016,
+          11.300049781799316,
+          -31.066192626953125
+        ]
+      },
+      "anchorNative": [
+        -4.637754979161989,
+        -55.244028509230844
+      ],
+      "anchor": [
+        554.4780615562627,
+        579.8411230250767
+      ],
+      "sourceFiles": [
+        "assets/models/pt-105-locales-tecnicos-hq.glb",
+        "assets/models/pt-105-locales-tecnicos-hq-p02.glb",
+        "assets/models/pt-105-locales-tecnicos-hq-p03.glb",
+        "assets/models/pt-105-locales-tecnicos-hq-p04.glb",
+        "assets/models/pt-105-locales-tecnicos-hq-p05.glb",
+        "assets/models/pt-105-locales-tecnicos-hq-p06.glb",
+        "assets/models/pt-105-locales-tecnicos-hq-p07.glb",
+        "assets/models/pt-105-locales-tecnicos-hq-p08.glb"
+      ]
+    },
+    {
+      "id": "PT106",
+      "bounds": {
+        "min": [
+          602.336181640625,
+          1.034909963607788,
+          -11.732324600219727
+        ],
+        "max": [
+          613.699462890625,
+          8.304610252380371,
+          85.05513000488281
+        ]
+      },
+      "anchorNative": [
+        606.0672846255095,
+        34.71583629691082
+      ],
+      "anchor": [
+        2203.3816684888757,
+        822.7327580016592
+      ],
+      "sourceFiles": [
+        "assets/models/registration/pt106-l1t1-1542-106-con-ed-arq-mo-0001-r01.glb",
+        "assets/models/registration/pt106-l1t1-1542-106-con-ed-arq-mo-0002-r01.glb"
+      ]
+    },
+    {
+      "id": "PT107",
+      "bounds": {
+        "min": [
+          54.891929626464844,
+          1.25,
+          -20.224313735961914
+        ],
+        "max": [
+          207.37281799316406,
+          19.03500747680664,
+          23.645044326782227
+        ]
+      },
+      "anchorNative": [
+        133.21043594210755,
+        22.65584046232934
+      ],
+      "anchor": [
+        926.6681770436904,
+        790.1707692482894
+      ],
+      "sourceFiles": [
+        "assets/models/registration/pt107-l1t1-1542-107-con-ed-arq-mo-0001-r01.glb",
+        "assets/models/registration/pt107-l1t1-1542-107-con-ed-arq-mo-0001-r02.glb",
+        "assets/models/registration/pt107-l1t1-1542-107-con-ed-arq-mo-0001-r03.glb",
+        "assets/models/registration/pt107-l1t1-1542-107-con-ed-arq-mo-0001-r04.glb",
+        "assets/models/registration/pt107-l1t1-1542-107-con-ed-arq-mo-0001-r05.glb"
+      ]
+    },
+    {
+      "id": "PT108",
+      "bounds": {
+        "min": [
+          -148.4500274658203,
+          -0.1501000076532364,
+          -152.7847137451172
+        ],
+        "max": [
+          212.31613159179688,
+          23.25,
+          -30.850971221923828
+        ]
+      },
+      "anchorNative": [
+        115.16383330255961,
+        -33.39762865382133
+      ],
+      "anchor": [
+        877.9423499169111,
+        638.8264026346825
+      ],
+      "sourceFiles": [
+        "assets/models/pt-108-mantenimiento-mayor-hq.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p02.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p03.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p04.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p05.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p06.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p07.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p08.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p09.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p10.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p11.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p12.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p13.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p14.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p15.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p16.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p17.glb",
+        "assets/models/pt-108-mantenimiento-mayor-hq-p18.glb"
+      ]
+    },
+    {
+      "id": "PT109",
+      "bounds": {
+        "min": [
+          68.70487976074219,
+          0.4499500095844269,
+          47.79796600341797
+        ],
+        "max": [
+          236.1213836669922,
+          9.010010719299316,
+          72.55767822265625
+        ]
+      },
+      "anchorNative": [
+        81.71317371102266,
+        64.29011107600013
+      ],
+      "anchor": [
+        787.6255690197612,
+        902.5832999052004
+      ],
+      "sourceFiles": [
+        "assets/models/pt-109-tanque-hq-p01-v00.glb",
+        "assets/models/pt-109-tanque-hq-p01-v00-p02.glb",
+        "assets/models/pt-109-tanque-hq-p01-v00-p03.glb",
+        "assets/models/pt-109-tanque-hq-p01-v00-p04.glb",
+        "assets/models/pt-109-tanque-hq-p02-v00.glb"
+      ]
+    },
+    {
+      "id": "PT111",
+      "bounds": {
+        "min": [
+          184.02159118652344,
+          3.270050048828125,
+          -44.43486022949219
+        ],
+        "max": [
+          215.76068115234375,
+          21.800050735473633,
+          -28.181076049804688
+        ]
+      },
+      "anchorNative": [
+        193.8972977333154,
+        -34.744947755630115
+      ],
+      "anchor": [
+        1090.5227038799517,
+        635.1886410597988
+      ],
+      "sourceFiles": [
+        "assets/models/pt-111-puesto-mando-hq-p01-v00.glb",
+        "assets/models/pt-111-puesto-mando-hq-p02-v00.glb",
+        "assets/models/pt-111-puesto-mando-hq-p03-v00.glb",
+        "assets/models/pt-111-puesto-mando-hq-p04-v00.glb",
+        "assets/models/pt-111-puesto-mando-hq-p05-v00.glb",
+        "assets/models/pt-111-puesto-mando-hq-p06-v00.glb",
+        "assets/models/pt-111-puesto-mando-hq-p07-v00.glb",
+        "assets/models/pt-111-puesto-mando-hq-p08-v00.glb"
+      ]
+    },
+    {
+      "id": "PT112",
+      "bounds": {
+        "min": [
+          -110.69649505615234,
+          0.05996000021696091,
+          -152.66163635253906
+        ],
+        "max": [
+          212.1259002685547,
+          19.300050735473633,
+          -139.49298095703125
+        ]
+      },
+      "anchorNative": [
+        55.13681943075998,
+        -146.28851318359375
+      ],
+      "anchor": [
+        715.8694124630521,
+        334.0210144042969
+      ],
+      "sourceFiles": [
+        "assets/models/pt-112-torno-foso-hq.glb"
+      ]
+    }
+  ]
+}

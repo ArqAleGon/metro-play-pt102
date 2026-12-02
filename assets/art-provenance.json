@@ -14,5 +14,20 @@
     "PT103 reference contains dispersed small components; its booth is simplified",
     "PT110 has no model and remains a fenced pending area",
     "Video is illustrative, not a gameplay recording"
-  ]
+  ],
+  "v9": {
+    "job": "629b023a-93df-4142-9fe4-5d2833c95a6c",
+    "referenceMedia": "15751d93-0e07-4683-b10b-0a26d5054be9",
+    "asset": "site-pixel-v9.png",
+    "geometryMask": "site-native-v9.png",
+    "placement": "Single shared projection of ten native GLB model sets; no per-building translation",
+    "simulated": [
+      "rails",
+      "rolling stock",
+      "pedestrian sidewalks",
+      "landscape",
+      "interaction access points"
+    ],
+    "PT110": "No verified placement; omitted"
+  }
 }
