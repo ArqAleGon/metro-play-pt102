@@ -7,3 +7,6 @@
 @media(pointer:coarse) and (max-height:500px){#minimap{top:60px;width:155px}#mission{width:240px}#prizes{bottom:130px}#rank{display:none}#guide-portrait{height:65px;width:55px}#guide-text{min-height:0}#guide-dialog h2{font-size:18px}}
 
 header a{pointer-events:auto;touch-action:manipulation}header a:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+
+.career-hero{width:100%;max-height:280px;object-fit:cover;border-radius:10px;margin:10px 0}.career-hero[hidden]{display:none}#case-options{display:grid;gap:10px}#case-options button{text-align:left;white-space:normal;padding:14px}#case-feedback{color:#ffe09b;min-height:2em}#case-dialog{max-width:620px}#career-credentials{display:block;margin:10px 0;color:#ffe09b}#intro{max-width:680px}#done{background:linear-gradient(#132a35e8,#132a35fa),url(assets/career-team-v17.jpg) center/cover}
+#case-dialog,#intro{width:min(680px,calc(100vw - 24px));max-width:calc(100vw - 24px);overflow-x:hidden;overflow-wrap:anywhere}#case-options button{min-width:0;width:100%}#case-dialog h3{line-height:1.45}

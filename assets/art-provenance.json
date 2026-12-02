@@ -79,5 +79,26 @@
     "status": "completed",
     "layout": "No changes to building placement, rail alignment or fleet routes",
     "fiction": "Illustrations and learning descriptions; contract icon is not a real contract"
+  },
+  "mission2v17": {
+    "release": "v17",
+    "provider": "Higgsfield",
+    "purpose": "Ilustración y video de bienvenida de Administración; ambientación ficticia, no reconstrucción IFC",
+    "referenceImages": [
+      "assets/guide-welcome.png",
+      "assets/guide-culture.jpg"
+    ],
+    "image": {
+      "file": "assets/career-team-v17.jpg",
+      "model": "gpt_image_2_6",
+      "job": "ee89da29-c23e-416c-bdf8-e14e3d761260"
+    },
+    "video": {
+      "file": "assets/career-welcome-v17.mp4",
+      "model": "seedance_2_5",
+      "job": "84e65e04-6193-495c-abba-7fa97fc710d1",
+      "seconds": 5,
+      "audio": false
+    }
   }
 }
