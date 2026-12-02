@@ -42,5 +42,11 @@
       "pedestrian sidewalks",
       "landscape"
     ]
+  },
+  "v11": {
+    "trainArtwork": "Original detailed pixel sprite from patio-rpg-v7.png, articulated along surveyed tracks",
+    "inferredJunctions": 61,
+    "surveyPointsUnchanged": true,
+    "junctionStatus": "Educational inference by continuity and tangency; not surveyed geometry"
   }
 }
