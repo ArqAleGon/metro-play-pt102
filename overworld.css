@@ -9,3 +9,5 @@
 @media(max-height:500px) and (min-width:701px){#gem-mission{top:85px;width:250px;padding:8px}#gem-instruction{font-size:11px;margin:5px 0}#gem-heading{font-size:15px}}
 
 #gem-toggle{position:absolute;top:7px;right:7px;padding:2px 8px;font-size:16px}#gem-status{display:block;padding-right:27px}#gem-mission.collapsed{padding:9px 12px}#gem-mission.collapsed #gem-heading,#gem-mission.collapsed #gem-instruction,#gem-mission.collapsed .gem-buttons{display:none}#gem-mission.collapsed .gem-totals{font-size:13px;margin-top:5px}#gem-mission.collapsed #gem-progress{height:4px;margin:3px 0 0}
+
+#gem-mission.collapsed .gem-totals{padding-right:34px}
