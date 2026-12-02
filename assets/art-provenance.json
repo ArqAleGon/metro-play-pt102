@@ -29,5 +29,18 @@
       "interaction access points"
     ],
     "PT110": "No verified placement; omitted"
+  },
+  "v10": {
+    "railSource": "L1T1-5810-101-CON-CN-GEN-PL-0001_VZ0.pdf",
+    "data": "rail-layout.json",
+    "surveyPoints": 1341,
+    "testTrack": "VP",
+    "VPpoints": 181,
+    "buildingImage": "Unchanged v9 Higgsfield artwork and native hard mask; shared canvas offset only",
+    "simulated": [
+      "rolling stock",
+      "pedestrian sidewalks",
+      "landscape"
+    ]
   }
 }

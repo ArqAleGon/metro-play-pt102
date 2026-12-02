@@ -48,3 +48,9 @@ El enlace Mapa del encabezado de PT102 recibe clic y toque. Tres trenes se anima
 ## V9 — Implantación BIM y exteriores simulados
 Diez modelos comparten origen [86550,2541.5,-105450], rotación -atan2(.504612267,.8633461) y escala 2.7 px/m. `site-layout.json` conserva límites y anclas nativas; no hay desplazamientos individuales. PT110 queda pendiente. Los accesos son puntos de interacción del juego, no puertas certificadas.
 La máscara de `site-native-v9.png` limita la pintura Higgsfield (`629b023a-93df-4142-9fe4-5d2833c95a6c`) a las siluetas del modelo. Vías, trenes, andenes peatonales y paisajismo son simulados; no representan diseños ferroviarios ni estado construido.
+
+
+## V10 — Vías tomadas del plano VZ0
+Fuente: L1T1-5810-101-CON-CN-GEN-PL-0001_VZ0.pdf; tablas de las páginas PDF 12–21 (láminas 11–20). Se extraen 1.341 puntos en 37 tablas/tramos, incluida VP (181 puntos) y VC. El sistema PDF X=norte / Y=este se transforma a GLB [este, altura, -norte], aplicando exactamente la rotación y origen comunes de los edificios. El encuadre se amplía 432 px a la izquierda y 96 px arriba; no se alteran las posiciones relativas BIM.
+`rail-layout.json` preserva código, página, columna cuando corresponde, identificador de punto, coordenadas y hash de la fuente. Se interpola entre puntos próximos de cada tabla para esquematizar los tramos. Las conexiones no tabuladas no se inventan: el esquema no representa una red operativa continua ni sustituye el documento. Se omite la fila P41 sin coordenadas en la tercera tabla de página 18; la tabla AI1 duplicada en página 21 se dibuja una sola vez.
+Los tres trenes animados siguen VP, E8 y MP3. Su escala, velocidad y operación son simuladas. Andenes y paisajismo continúan siendo ambientación.

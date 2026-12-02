@@ -1,13 +1,16 @@
+import {createRails} from './site-rails.mjs?v=10';
 // All buildings share this single native BIM projection. No per-building translation.
 export async function createSite(){
- const layout=await(await fetch('site-layout.json?v=9')).json(),W=layout.width,H=layout.height;
+ const layout=await(await fetch('site-layout.json?v=10')).json(),W=layout.width,H=layout.height;
  const load=src=>new Promise((resolve,reject)=>{const i=new Image();i.onload=()=>resolve(i);i.onerror=reject;i.src=src;});
+ const railData=await(await fetch('rail-layout.json?v=10')).json(),rails=createRails(railData);
+ const [ix,iy]=layout.imageOffset;
  const native=await load('assets/site-native-v9.png');
- const layer=document.createElement('canvas');layer.width=W;layer.height=H;const c=layer.getContext('2d',{willReadFrequently:true});c.drawImage(native,0,0);
+ const layer=document.createElement('canvas');layer.width=W;layer.height=H;const c=layer.getContext('2d',{willReadFrequently:true});c.drawImage(native,ix,iy);
  const alpha=c.getImageData(0,0,W,H).data;
  const blocked=(x,y)=>{if(x<36||y<36||x>W-36||y>H-36)return true;for(const [dx,dy] of [[0,0],[7,0],[-7,0],[0,7],[0,-7]])if(alpha[(Math.floor(y+dy)*W+Math.floor(x+dx))*4+3]>100)return true;return false;};
  // Use the original silhouette as a hard mask: generated paint cannot relocate architecture.
- try{const art=await load('assets/site-pixel-v9.png');c.clearRect(0,0,W,H);c.drawImage(art,0,0,W,H);c.globalCompositeOperation='destination-in';c.drawImage(native,0,0);c.globalCompositeOperation='source-over';c.globalAlpha=.22;c.drawImage(native,0,0);c.globalAlpha=1;}catch{/* The native render is a complete, positioned fallback. */}
+ try{const art=await load('assets/site-pixel-v9.png');c.clearRect(0,0,W,H);c.drawImage(art,ix,iy,native.width,native.height);c.globalCompositeOperation='destination-in';c.drawImage(native,ix,iy);c.globalCompositeOperation='source-over';c.globalAlpha=.22;c.drawImage(native,ix,iy);c.globalAlpha=1;}catch{/* The native render is a complete, positioned fallback. */}
  const ground=document.createElement('canvas');ground.width=W;ground.height=H;const g=ground.getContext('2d');g.fillStyle='#5b7850';g.fillRect(0,0,W,H);
  for(let i=0;i<20000;i++){g.fillStyle=i%2?'#6c8657':'#496844';g.fillRect((i*137)%W,(i*97)%H,3,2);}
  g.fillStyle='#a0a292';g.fillRect(52,72,W-104,H-144);
@@ -29,17 +32,14 @@ export async function createSite(){
  for(const points of paths)line(points,'#727869',22);
  for(const points of paths)line(points,'#ded5bb',17);
  for(const points of paths){g.setLineDash([1,11]);line(points,'#b6ad97',15);g.setLineDash([]);}
- // Simulated rail yard: ballast, sleepers, paired rails, and a fan of tracks.
- const rail=(points)=>{line(points,'#777970',22);line(points,'#8a887d',18);g.setLineDash([3,7]);line(points,'#544d43',17);g.setLineDash([]);line(points,'#c3c6bc',10);line(points,'#777970',6);};
- for(let n=0;n<6;n++)rail([[1290,175+n*32],[1450,175+n*32],[1670,220+n*52],[2140,220+n*52]]);
- rail([[1840,480],[2000,540],[2180,740],[2208,820]]);
- rail([[1410,175],[1540,207],[1670,272]]);
+ // Survey-derived track geometry replaces the old simulated fan.
+ rails.draw(g);
  // Landscape beds, shrubs, trees and benches are educational scenery only.
- const nearPath=(x,y)=>paths.some(p=>p.some(q=>Math.hypot(q[0]-x,q[1]-y)<35));
+ const nearPath=(x,y)=>rails.near(x,y,40)||paths.some(p=>p.some(q=>Math.hypot(q[0]-x,q[1]-y)<35));
  const tree=(x,y)=>{g.fillStyle='#314b3960';g.fillRect(x-8,y+4,29,14);g.fillStyle='#76583b';g.fillRect(x-2,y-4,5,18);g.fillStyle='#365b3b';g.fillRect(x-15,y-24,30,26);g.fillRect(x-21,y-17,42,15);g.fillStyle='#63874d';g.fillRect(x-14,y-27,25,21);g.fillStyle='#87a05c';g.fillRect(x-10,y-25,12,8);};
- for(let x=130;x<W-130;x+=62)for(const y of [1000,1060])if(!blocked(x,y)&&!nearPath(x,y)){g.fillStyle='#698451';g.fillRect(x-24,y-33,48,52);tree(x,y);}
- for(let x=1320;x<2050;x+=75)for(const y of [600,920])if(!nearPath(x,y)){g.fillStyle='#6f8958';g.fillRect(x-28,y-33,56,52);tree(x,y);g.fillStyle='#d4b56f';g.fillRect(x+18,y+18,13,4);}
+ for(let x=130;x<W-130;x+=62)for(const y of [H-140,H-80])if(!blocked(x,y)&&!nearPath(x,y)){g.fillStyle='#698451';g.fillRect(x-24,y-33,48,52);tree(x,y);}
+ for(let x=1700;x<2500;x+=75)for(const y of [700,900])if(!blocked(x,y)&&!nearPath(x,y)){g.fillStyle='#6f8958';g.fillRect(x-28,y-33,56,52);tree(x,y);g.fillStyle='#d4b56f';g.fillRect(x+18,y+18,13,4);}
  for(const p of placements){const [x,y]=p.door;g.fillStyle='#f0e6cb';g.fillRect(x-10,y-6,20,12);if(!blocked(x+22,y)){g.fillStyle='#364c45';g.fillRect(x+22,y-18,3,20);g.fillStyle='#ffe6a4';g.fillRect(x+19,y-21,9,5);}}
  function draw(ctx){ctx.drawImage(ground,0,0);ctx.drawImage(layer,0,0);}
- return {layout,placements,blocked,clearEdge,draw};
+ return {layout,placements,blocked,clearEdge,draw,railData};
 }
