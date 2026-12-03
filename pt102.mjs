@@ -4,7 +4,7 @@ import {levelOf} from './levels.mjs?v=5';
 import {createAdaptiveCamera} from './camera.mjs?v=4';
 import {createNavigation} from './navigation.mjs?v=5';
 import {createMetroRobot} from './robot.mjs?v=5';
-import {createExperience} from './career-experience.mjs?v=21';
+import {createExperience} from './career-experience.mjs?v=22';
 import * as T from 'three';
 import {GLTFLoader} from './vendor/GLTFLoader.js';
 import {MeshoptDecoder} from './vendor/meshopt_decoder.module.js';
@@ -70,7 +70,7 @@ robot=createMetroRobot();avatar=robot.root;player.add(avatar);player.rotation.y=
 for(const x of [1,8,15,23])for(const z of [-3,5]){const panel=block(x,6.65,z,1.2,.035,.22,'#e9edf1');panel.material.emissive.set('#fff4de');panel.material.emissiveIntensity=1.6;}await navigation.load();architecture.updateMatrixWorld(true);scene.updateMatrixWorld(true);sun.shadow.needsUpdate=true;renderer.shadowMap.needsUpdate=true;cameraColliders.push(...new Set([...architecture.children,...doors,...obstacles,...floors]));ready=true;$('#loading').textContent='Edificio cargado · cinco puestos · '+(mode==='expert'?'8 casos · Experto':'4 casos · Explorador');$('#start').disabled=false;$('#start').textContent=step?'Continuar recorrido':'Entrar al entorno';$('#interact').disabled=false;document.body.dataset.ready='true';updateHUD();}catch(e){console.error(e);$('#loading').textContent='No se pudo cargar: '+e.message;}}
 function claimRewards(){const earned=claimCareerRewards();features.sync();$('#download').textContent='Ver mis recompensas';$('#done').close();$('#prizes-dialog').showModal();if(earned){features.audio.action(true);notify('¡Recompensas reclamadas! Insignia de equipo y tres credenciales. Tus XP ya están en tu saldo.');}}
 $('#intro').showModal();$('#start').onclick=()=>{$('#intro').close();features.start();};$('#help').onclick=()=>{$('#help-dialog').showModal();keys.clear();};$('#close-help').onclick=()=>$('#help-dialog').close();$('#interact').onclick=()=>act();$('#continue').onclick=()=>$('#done').close();$('#download').onclick=claimRewards;$('#reset').onclick=()=>{if(!confirm('¿Reiniciar este recorrido? Tus credenciales y premios se conservan.'))return;career=freshCareer(mode);records=career.records;step=0;doorOpen=false;crate.visible=true;player.position.set(-10,Y,-2.85);yaw=-Math.PI/2;saveCareer();updateHUD();notify('Recorrido reiniciado. Credenciales conservadas.');};
-$('#to-cocheras').onclick=()=>{saveCareer();location.href='index.html?v=21&next=cocheras';};
+$('#to-cocheras').onclick=()=>{saveCareer();location.href='index.html?v=22&next=cocheras';};
 $('#intro-mode').textContent=(mode==='expert'?'Experto · 8 casos · solo minimapa · voz opcional':'Explorador · 4 casos · hologramas, minimapa y voz')+'. Nivel heredado del mapa.';
 $('#play-cinematic').onclick=()=>{const v=$('#career-video');v.hidden=false;v.play().catch(()=>notify('Usa el botón de reproducción del video.'));};$('#intro').addEventListener('close',()=>$('#career-video').pause());
 

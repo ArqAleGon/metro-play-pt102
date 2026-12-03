@@ -1,8 +1,9 @@
-import {readGate} from './gate-core.mjs?v=21';
-import {createGateActivity} from './gate-activity.mjs?v=21';
+import {installNewGame} from './new-game.mjs?v=22';
+import {readGate} from './gate-core.mjs?v=22';
+import {createGateActivity} from './gate-activity.mjs?v=22';
 import {drawBuildingNames} from './building-names.mjs?v=20';
-import {createCareerMap} from './career-map.mjs?v=21';
-import {createGemMission} from './gem-mission.mjs?v=21';
+import {createCareerMap} from './career-map.mjs?v=22';
+import {createGemMission} from './gem-mission.mjs?v=22';
 import {createTrains} from './site-trains.mjs?v=19';
 import {createSite} from './site-world.mjs?v=17';
 const site=await createSite();
@@ -49,3 +50,5 @@ bg.onload=()=>{ready=true;$('#loading').hidden=true;try{const s=JSON.parse(sessi
 $('#view-site').onclick=()=>{if(!mission.unlocked()){notify('Durante la búsqueda se mantiene la vista completa del Patio Taller.');return;}overview=!overview;resize();$('#view-site').textContent=overview?'Acercar':'Vista general';};
 const accessibility=buildings.map(b=>({id:b.section,door:b.door,box:b.box,reachable:!!b.door&&(pathTo(b.door).length>0||Math.hypot(player.x-b.door[0],player.y-b.door[1])<20)}));
 window.overworldDiagnostics=()=>({ready,overview,projection:site.layout,railSource:site.railData.source,railTracks:site.railData.tracks.length, trains:trains.diagnostics(),mission:mission.diagnostics(),gate:gate.diagnostics(),buildingNames:buildings.map(b=>({id:b.section,name:b.label})),careers:careerMap.diagnostics(),player:{...player},near:near?.section,selected,routeRemaining:Math.max(0,route.length-routeIndex),blocked:blocked(player.x,player.y),buildings:accessibility});
+
+installNewGame();
