@@ -1,6 +1,6 @@
 import {createCareerMap} from './career-map.mjs?v=18';
 import {createGemMission} from './gem-mission.mjs?v=18';
-import {createTrains} from './site-trains.mjs?v=17';
+import {createTrains} from './site-trains.mjs?v=19';
 import {createSite} from './site-world.mjs?v=17';
 const site=await createSite();
 const trains=createTrains(site.railData);
