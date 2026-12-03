@@ -5,3 +5,5 @@
 #gate-activity::backdrop{background:#0b1c24}#gate-activity{width:min(1200px,96vw);max-width:1200px}#gate-track{image-rendering:auto}#gate-film[hidden],#gate-track[hidden]{display:none}
 
 #gate-warning{min-height:22px;color:#80ecff;font-weight:bold;text-align:center}#gate-jump{background:#247b92;color:white;flex:1}#gate-jump:disabled{opacity:.5}#gate-pause{min-width:100px}
+
+#gate-loot{color:#70ecdf;font-weight:800;text-align:center;padding:10px;background:#193b43;border:1px solid #36737b;border-radius:8px}
