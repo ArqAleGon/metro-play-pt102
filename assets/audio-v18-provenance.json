@@ -1,0 +1,16 @@
+{
+  "mapMusic": {
+    "provider": "Higgsfield / ElevenLabs Music",
+    "job": "38c9e62e-a2bb-45f2-bbf7-a5f6f2b195a4",
+    "reference": "Bogota Responde promotional instrumental",
+    "file": "patio-score-v18.mp3"
+  },
+  "welcome": {
+    "voice": "Karen",
+    "provider": "Higgsfield / Seed Audio",
+    "job": "caaf8312-951c-46c1-b749-0bb3911c9952",
+    "file": "career-welcome-v18.mp4",
+    "duration": 20.565
+  },
+  "footsteps": "Procedural robot step synchronized to actual displacement"
+}

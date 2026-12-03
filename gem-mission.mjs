@@ -1,4 +1,4 @@
-import {createMapAudio} from './map-audio.mjs?v=map-audio-1';
+import {createMapAudio} from './map-audio.mjs?v=map-audio-2';
 import {MISSION_KEY,GEMS,THEMES,parseState,freshState,summary,collect,readStored,placeGems} from './gem-mission-core.mjs?v=17';
 export function createGemMission({site,notify,onAdministration}){
  const $=s=>document.querySelector(s),seed=()=>crypto.getRandomValues(new Uint32Array(1))[0]||1;
@@ -22,5 +22,5 @@ export function createGemMission({site,notify,onAdministration}){
  $('#gem-level').onclick=()=>$('#gem-intro').showModal();$('#gem-journal').onclick=()=>$('#gem-collection').showModal();$('#gem-start').onclick=start;$('#gem-admin').onclick=onAdministration;$('#gem-next').onclick=()=>{$('#gem-complete').close();onAdministration();};$('#gem-keep-exploring').onclick=()=>$('#gem-complete').close();$('#gem-new').onclick=()=>$('#gem-reset').showModal();$('#gem-confirm-reset').onclick=()=>{const mode=state.mode;state=freshState(seed());state.mode=mode;state.started=false;visibleCount=-1;near=null;locate();persist();sync();$('#gem-reset').close();$('#gem-collection').close();$('#gem-intro').showModal();notify('Elige un nivel para la nueva búsqueda.');};
  window.addEventListener('storage',e=>{if(e.key!==MISSION_KEY)return;const restored=parseState(e.newValue);if(restored){state=restored;locate();sync();}});
  const image=new Image();image.onload=()=>sprite=image;image.src='assets/railway-gems-v15.png';locate();persist();sync();
- return {draw,update,pickup,hint,unlocked:()=>summary(state).unlocked,initial:()=>{if(!state.started)$('#gem-intro').showModal();},diagnostics:()=>({...summary(state),audio:audio.diagnostics(),seed:state.seed,mode:state.mode,started:state.started,gems:gems.map(g=>({...g,collected:state.collected.includes(g.id)}))})};
+ return {draw,update,movement:audio.movement,pickup,hint,unlocked:()=>summary(state).unlocked,initial:()=>{if(!state.started)$('#gem-intro').showModal();},diagnostics:()=>({...summary(state),audio:audio.diagnostics(),seed:state.seed,mode:state.mode,started:state.started,gems:gems.map(g=>({...g,collected:state.collected.includes(g.id)}))})};
 }
