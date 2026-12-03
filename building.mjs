@@ -14,8 +14,8 @@ $('#fit').onclick=()=>{yaw=.65;pitch=.65;distance=fitDistance;};$('#top').onclic
 function resize(){const r=canvas.getBoundingClientRect();renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;camera.updateProjectionMatrix();}window.addEventListener('resize',resize);resize();
 function frame(){camera.position.set(target.x+Math.sin(yaw)*Math.cos(pitch)*distance,target.y+Math.sin(pitch)*distance,target.z+Math.cos(yaw)*Math.cos(pitch)*distance);camera.lookAt(target);renderer.render(scene,camera);requestAnimationFrame(frame);}frame();
 try{
- const catalog=await(await fetch('map-catalog.json?v=6')).json(),id=new URLSearchParams(location.search).get('id')||'PT102',b=catalog.buildings.find(x=>x.section===id);
- if(!b)throw Error('Edificio no encontrado. Regresa al mapa y selecciona una edificación.');$('#code').textContent=b.section;$('#name').textContent=b.label;$('#play').hidden=!b.playable;
+ const catalog=await(await fetch('map-catalog.json?v=20')).json(),id=new URLSearchParams(location.search).get('id')||'PT102',b=catalog.buildings.find(x=>x.section===id);
+ if(!b)throw Error('Edificio no encontrado. Regresa al mapa y selecciona una edificación.');$('#code').textContent='PATIO TALLER';$('#name').textContent=b.label;$('#play').hidden=!b.playable;
  if(!b.files.length)throw Error('No hay geometría disponible para esta edificación.');
  const loader=new GLTFLoader();loader.setMeshoptDecoder(MeshoptDecoder);const world=new T.Group(),bounds=new T.Box3(),rotation=new T.Matrix4().makeRotationY(-Math.atan2(.504612267,.8633461));scene.add(world);
  for(const file of b.files){const gltf=await loader.loadAsync('project/'+file),origin=new T.Group();origin.position.fromArray(catalog.origin).negate();origin.add(gltf.scene);origin.updateMatrixWorld(true);const buckets=new Map(),geos=new Set(),materials=new Set();

@@ -1,0 +1,13 @@
+export const GATE_KEY='metro-porteria-v1';
+export const CHECKS=[
+ {title:'Identifica tu visita',icons:'🪪 + 📋 + 👮',question:'¿Qué debes presentar en el control de ingreso?',answers:['Credencial y autorización de visita','Solo una fotografía del edificio','Una captura de cualquier carné'],correct:0,why:'El personal de Portería verifica la identificación y la autorización antes de permitir la visita.'},
+ {title:'Prepárate para el recorrido',icons:'🦺 + 🪖 + 🥾',question:'Vas a una zona de obra. ¿Cómo preparas el ingreso?',answers:['Entro con cualquier ropa','Confirmo con el responsable la protección y las instrucciones requeridas','Me pongo un casco y entro sin avisar'],correct:1,why:'El responsable indica la protección y las condiciones de la zona. Los símbolos son orientativos; el juego no sustituye la inducción real.'},
+ {title:'Elige el acceso autorizado',icons:'🚧 + 🚶 + ✅',question:'Una barrera cierra el atajo. ¿Por dónde continúas?',answers:['Salto la barrera','Camino por la vía del tren','Uso el sendero habilitado y sigo al guía'],correct:2,why:'Respeta los cerramientos y las indicaciones del personal. Una vía ferroviaria no es un paso peatonal.'}
+];
+export const OBSTACLES=[{at:15,lane:1},{at:31,lane:0},{at:48,lane:2},{at:63,lane:1}];
+export function freshGate(){return {round:0,distance:0,lane:1,phase:'intro',hits:0,wrong:0,handled:[],finished:false};}
+export function advanceGate(s,dt){if(s.phase!=='run')return [];const before=s.distance;s.distance=Math.min(80,before+Math.min(dt,.1)*16);const events=[];for(let i=0;i<OBSTACLES.length;i++){const o=OBSTACLES[i];if(!s.handled.includes(i)&&before<o.at&&s.distance>=o.at){s.handled.push(i);if(s.lane===((o.lane+s.round)%3)){s.hits++;s.distance=Math.max(0,o.at-5);s.phase='obstacle';events.push('obstacle');break;}}}if(s.distance>=80){s.phase='quiz';events.push('quiz');}return events;}
+export function answerGate(s,index){if(s.phase!=='quiz')return false;if(index!==CHECKS[s.round].correct){s.wrong++;return false;}s.phase='correct';return true;}
+export function nextGate(s){if(s.phase!=='correct')return;s.round++;s.distance=0;s.handled=[];s.lane=1;s.phase=s.round===CHECKS.length?'complete':'run';s.finished=s.phase==='complete';}
+export function readGate(){try{return JSON.parse(localStorage.getItem(GATE_KEY)||sessionStorage.getItem(GATE_KEY)||'null');}catch{return null;}}
+export function claimGate(){if(readGate()?.claimed)return false;const value=JSON.stringify({claimed:true,points:150,badge:'Visitante responsable',at:new Date().toISOString()});try{localStorage.setItem(GATE_KEY,value);}catch{sessionStorage.setItem(GATE_KEY,value);}return true;}

@@ -2,7 +2,7 @@ import {mapXP} from './gem-mission-core.mjs?v=17';
 import {awardedSummary,CASES} from './careers-core.mjs?v=18';
 import {GuideVoice} from './voice.mjs?v=17';
 import {GameAudio} from './audio.mjs?v=18';
-import {createMinimap} from './minimap.mjs?v=5';
+import {createMinimap} from './minimap.mjs?v=20';
 import {createGuides,TOPIC_LINES} from './guides.mjs?v=17';
 export function createExperience({scene,player,steps,y,mapSegments,getStep,notify,keys,mode}){
  const $=s=>document.querySelector(s),audio=new GameAudio(),voice=new GuideVoice(audio,t=>$('#voice-status').textContent=t),guides=createGuides(scene,y),minimap=createMinimap($('#map-canvas'),mapSegments,steps,guides);let near=null,currentGuide=null;

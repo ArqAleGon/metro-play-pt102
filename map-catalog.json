@@ -38,7 +38,7 @@
     },
     {
       "section": "PT103",
-      "label": "Caseta de Control",
+      "label": "Portería",
       "files": [
         "assets/models/pt-103-caseta-control-hq-p01-v00.glb",
         "assets/models/pt-103-caseta-control-hq-p01-v00-p02.glb",
@@ -108,7 +108,7 @@
     },
     {
       "section": "PT106",
-      "label": "Máquina de Lavado",
+      "label": "Lavado de trenes",
       "files": [
         "assets/models/registration/pt106-l1t1-1542-106-con-ed-arq-mo-0001-r01.glb",
         "assets/models/registration/pt106-l1t1-1542-106-con-ed-arq-mo-0002-r01.glb"
@@ -188,7 +188,7 @@
     },
     {
       "section": "PT109",
-      "label": "Tanque",
+      "label": "Tanque de agua",
       "files": [
         "assets/models/pt-109-tanque-hq-p01-v00.glb",
         "assets/models/pt-109-tanque-hq-p01-v00-p02.glb",
@@ -212,7 +212,7 @@
     },
     {
       "section": "PT110",
-      "label": "PTAR",
+      "label": "Planta de tratamiento de aguas residuales",
       "files": [],
       "sources": [
         "L1T1-1542-110-CON-ED-ARQ-MO-0001_V00.ifc"
@@ -255,7 +255,7 @@
     },
     {
       "section": "PT112",
-      "label": "Torno en Foso",
+      "label": "Torno en foso",
       "files": [
         "assets/models/pt-112-torno-foso-hq.glb"
       ],
