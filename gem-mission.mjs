@@ -1,4 +1,4 @@
-import {createMapAudio} from './map-audio.mjs?v=map-audio-2';
+import {createMapAudio} from './map-audio.mjs?v=21';
 import {MISSION_KEY,GEMS,THEMES,parseState,freshState,summary,collect,readStored,placeGems} from './gem-mission-core.mjs?v=17';
 export function createGemMission({site,notify,onAdministration}){
  const $=s=>document.querySelector(s),seed=()=>crypto.getRandomValues(new Uint32Array(1))[0]||1;

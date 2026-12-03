@@ -1,6 +1,6 @@
 import {mapXP} from './gem-mission-core.mjs?v=17';
 import {awardedSummary,CASES} from './careers-core.mjs?v=18';
-import {GuideVoice} from './voice.mjs?v=17';
+import {GuideVoice} from './voice.mjs?v=21';
 import {GameAudio} from './audio.mjs?v=18';
 import {createMinimap} from './minimap.mjs?v=20';
 import {createGuides,TOPIC_LINES} from './guides.mjs?v=17';
