@@ -1,9 +1,9 @@
-import {installNewGame} from './new-game.mjs?v=24';
-import {readGate} from './gate-core.mjs?v=24';
-import {createGateActivity} from './gate-activity.mjs?v=24';
+import {installNewGame} from './new-game.mjs?v=25';
+import {readGate} from './gate-core.mjs?v=25';
+import {createGateActivity} from './gate-activity.mjs?v=25';
 import {drawBuildingNames} from './building-names.mjs?v=20';
-import {createCareerMap} from './career-map.mjs?v=24';
-import {createGemMission} from './gem-mission.mjs?v=24';
+import {createCareerMap} from './career-map.mjs?v=25';
+import {createGemMission} from './gem-mission.mjs?v=25';
 import {createTrains} from './site-trains.mjs?v=19';
 import {createSite} from './site-world.mjs?v=17';
 const site=await createSite();
