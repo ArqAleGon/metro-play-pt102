@@ -15,3 +15,15 @@
 .mission-guide{display:flex;align-items:center;gap:18px}.mission-guide img{width:72px;height:110px;object-fit:contain}#gem-mode{display:block;width:100%;padding:12px;margin:10px 0;font:inherit;background:#19382f;color:white}#mission-steps{display:flex;gap:8px;margin:8px 0}#mission-steps span{border:1px solid #a7b8ad;padding:4px 9px;opacity:.6}#mission-steps .done{background:#e8cd74;color:#162b24;opacity:1}#gem-radar{color:#ffe293;font-weight:bold}#gem-fact{position:fixed;right:16px;top:100px;max-width:270px;padding:16px;background:#19362ef2;color:#fff6df;border:2px solid #d8c27e;z-index:8}#gem-fact button{float:right}#gem-fact p{line-height:1.45}.collapsed #mission-steps,.collapsed #gem-radar{display:none}@media(max-width:600px){#gem-fact{top:auto;bottom:145px;right:8px;max-width:230px;font-size:12px}}
 
 #career-map-status{position:fixed;right:14px;top:100px;background:#16392ff2;border:2px solid #75dec6;color:#fff3d1;padding:14px;max-width:275px;font:13px system-ui}#career-map-status p{margin:7px 0}#career-map-status button{margin:4px}#mission-steps .available{border-color:#75dec6;opacity:1;color:#75dec6}.career-map-hero{width:100%;max-height:240px;object-fit:cover}#career-album{padding:0;list-style:none}#career-album li{padding:12px;border-left:3px solid #75dec6;margin:10px 0;background:#234738}@media(max-width:600px){#career-map-status{top:auto;bottom:145px;right:8px;max-width:220px;font-size:11px;padding:8px}}
+/* Phone-only map HUD: preserve the full site and desktop layout. */
+@media(max-width:700px){
+ header{top:max(6px,env(safe-area-inset-top));left:6px;right:6px;gap:5px;display:block}
+ .brand{display:inline-flex;padding:4px 7px;gap:6px}.brand img{width:22px;height:22px}.brand strong{font-size:9px;letter-spacing:1px}.brand small{font-size:7px;margin-top:2px}
+ header nav{display:flex;width:100%;gap:4px;margin-top:5px}header nav button{flex:1;min-width:0;min-height:38px;padding:5px 3px;font-size:9px;line-height:1.15}
+ #gem-mission,#gem-mission.collapsed{top:94px;left:6px;width:calc(100% - 12px);padding:6px 8px}
+ #gem-status{font-size:7px;letter-spacing:.4px}.gem-totals,#gem-mission.collapsed .gem-totals{font-size:11px;margin-top:2px}
+ #gem-heading{font-size:12px}#gem-instruction{font-size:10px}#gem-radar{font-size:10px;margin:4px 0}#mission-steps{gap:4px;margin:4px 0}#mission-steps span{font-size:9px;padding:2px 6px}
+ #gem-toggle{min-width:30px;min-height:28px;top:4px;right:4px;font-size:14px}#gem-progress{margin:2px 0;height:3px}
+ #touch{left:10px;bottom:max(18px,env(safe-area-inset-bottom));grid-template-columns:repeat(3,44px);grid-template-rows:repeat(2,44px)}
+ #gem-fact{font-size:11px;max-width:210px}#toast{font-size:11px;padding:8px;top:155px}
+}
