@@ -7,3 +7,5 @@
 #gate-warning{min-height:22px;color:#80ecff;font-weight:bold;text-align:center}#gate-jump{background:#247b92;color:white;flex:1}#gate-jump:disabled{opacity:.5}#gate-pause{min-width:100px}
 
 #gate-loot{color:#70ecdf;font-weight:800;text-align:center;padding:10px;background:#193b43;border:1px solid #36737b;border-radius:8px}
+
+#gate-skip{background:#f3d487;color:#16372e;font-weight:bold;margin-top:6px;min-height:40px}

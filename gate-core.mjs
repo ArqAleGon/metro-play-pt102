@@ -27,3 +27,5 @@ export function readGate(){try{return JSON.parse(localStorage.getItem(GATE_KEY)|
 export function claimGate(){if(readGate()?.checks===5)return false;const value=JSON.stringify({...readGate(),claimed:true,checks:5,points:150,badge:'Visitante responsable',at:new Date().toISOString()});try{localStorage.setItem(GATE_KEY,value);}catch{sessionStorage.setItem(GATE_KEY,value);}return true;}
 
 export function collectGateReward(id){const saved=readGate()||{};const ids=saved.collectibles||[];if(ids.includes(id))return false;const value=JSON.stringify({...saved,collectibles:[...ids,id],collectionXP:(saved.collectionXP||0)+20});try{localStorage.setItem(GATE_KEY,value);}catch{sessionStorage.setItem(GATE_KEY,value);}return true;}
+
+export function skipGate(){const value=JSON.stringify({...readGate(),skipped:true});try{localStorage.setItem(GATE_KEY,value);}catch{sessionStorage.setItem(GATE_KEY,value);}}
